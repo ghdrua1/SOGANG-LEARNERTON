@@ -1,0 +1,23 @@
+# --- 기본 유틸리티 ---
+python-dotenv
+requests
+beautifulsoup4
+
+# --- AI & LLM ---
+openai
+langchain
+langchain-openai
+langchain-community
+langgraph
+
+# --- 검색 & 데이터베이스 ---
+tavily-python
+chromadb
+
+# --- 프론트엔드 (기존 Streamlit용) ---
+streamlit
+
+# --- API 서버 (추가된 부분) ---
+fastapi
+uvicorn[standard]
+python-multipart
